@@ -212,7 +212,7 @@ export const links = {
 	cards: [
 		{
 			title: "My website",
-			link: "https://elcarrillo.github.io/portfolio/",
+			link: "https://elcarrillo.com/",
 		},
 {
   title: "My ResearchGate Profile",
