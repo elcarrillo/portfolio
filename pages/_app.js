@@ -1,7 +1,12 @@
 import { useEffect } from 'react';
 import Script from 'next/script';
+import '@fortawesome/fontawesome-svg-core/styles.css';
+import { config } from '@fortawesome/fontawesome-svg-core';
 import '../styles/custom.global.scss';
 import { useRouter } from 'next/router';
+
+// Next.js strips Font Awesome's runtime-injected style tag, so ship its CSS with the app instead.
+config.autoAddCss = false;
 
 function MyApp({ Component, pageProps }) {
   const router = useRouter();
