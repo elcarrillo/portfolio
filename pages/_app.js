@@ -50,6 +50,12 @@ function MyApp({ Component, pageProps }) {
           `,
         }}
       />
+      {/* Cloudflare Web Analytics */}
+      <Script
+        strategy="afterInteractive"
+        src="https://static.cloudflareinsights.com/beacon.min.js"
+        data-cf-beacon='{"token": "9f44359fe3184e9e8a24e2c8f739d71b"}'
+      />
       <Component {...pageProps} />
     </>
   );
